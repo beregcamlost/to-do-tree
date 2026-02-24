@@ -1,0 +1,154 @@
+id = "todo-tree"
+name = "Todo Tree"
+description = "Scans workspace for TODO/FIXME/BUG/HACK/XXX comments and surfaces them via LSP diagnostics, document symbols, and workspace symbols"
+version = "0.1.0"
+schema_version = 1
+authors = ["Antoniojose Figueroa <beregcamlost@gmail.com>"]
+repository = "https://github.com/beregcamlost/to-do-tree"
+languages = []
+capabilities = []
+
+[lib]
+kind = "Rust"
+version = "0.6.0"
+
+[language_servers.todo-tree-server]
+name = "Todo Tree"
+languages = [
+    "Astro",
+    "Bash",
+    "C",
+    "C#",
+    "C++",
+    "Clojure",
+    "CoffeeScript",
+    "CSS",
+    "Dart",
+    "Diff",
+    "Docker",
+    "Elixir",
+    "Elm",
+    "ERB",
+    "Erlang",
+    "F#",
+    "Fish",
+    "GDScript",
+    "Git Commit",
+    "GLSL",
+    "Go",
+    "GraphQL",
+    "Groovy",
+    "Haskell",
+    "HCL",
+    "HEEX",
+    "HTML",
+    "INI",
+    "Java",
+    "JavaScript",
+    "JSON",
+    "JSX",
+    "Julia",
+    "Kotlin",
+    "LaTeX",
+    "Lua",
+    "Makefile",
+    "Markdown",
+    "Nix",
+    "Nu",
+    "Objective-C",
+    "OCaml",
+    "Perl",
+    "PHP",
+    "Prisma",
+    "Proto",
+    "Puppet",
+    "PureScript",
+    "Python",
+    "R",
+    "Racket",
+    "Ruby",
+    "Rust",
+    "Scala",
+    "Scheme",
+    "SCSS",
+    "SQL",
+    "Svelte",
+    "Swift",
+    "TOML",
+    "TSX",
+    "TypeScript",
+    "Vue.js",
+    "WGSL",
+    "XML",
+    "YAML",
+    "Zig",
+]
+
+[language_servers.todo-tree-server.language_ids]
+Astro = "astro"
+Bash = "shellscript"
+C = "c"
+"C#" = "csharp"
+"C++" = "cpp"
+Clojure = "clojure"
+CoffeeScript = "coffeescript"
+CSS = "css"
+Dart = "dart"
+Diff = "diff"
+Docker = "dockerfile"
+Elixir = "elixir"
+Elm = "elm"
+ERB = "erb"
+Erlang = "erlang"
+"F#" = "fsharp"
+Fish = "fish"
+GDScript = "gdscript"
+"Git Commit" = "git-commit"
+GLSL = "glsl"
+Go = "go"
+GraphQL = "graphql"
+Groovy = "groovy"
+Haskell = "haskell"
+HCL = "hcl"
+HEEX = "heex"
+HTML = "html"
+INI = "ini"
+Java = "java"
+JavaScript = "javascript"
+JSON = "json"
+JSX = "javascriptreact"
+Julia = "julia"
+Kotlin = "kotlin"
+LaTeX = "latex"
+Lua = "lua"
+Makefile = "makefile"
+Markdown = "markdown"
+Nix = "nix"
+Nu = "nushell"
+"Objective-C" = "objective-c"
+OCaml = "ocaml"
+Perl = "perl"
+PHP = "php"
+Prisma = "prisma"
+Proto = "proto"
+Puppet = "puppet"
+PureScript = "purescript"
+Python = "python"
+R = "r"
+Racket = "racket"
+Ruby = "ruby"
+Rust = "rust"
+Scala = "scala"
+Scheme = "scheme"
+SCSS = "scss"
+SQL = "sql"
+Svelte = "svelte"
+Swift = "swift"
+TOML = "toml"
+TSX = "typescriptreact"
+TypeScript = "typescript"
+"Vue.js" = "vue"
+WGSL = "wgsl"
+XML = "xml"
+YAML = "yaml"
+Zig = "zig"
